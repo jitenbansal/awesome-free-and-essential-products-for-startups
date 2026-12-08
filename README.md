@@ -269,6 +269,7 @@ If you don’t have technical background you can start from these hosted version
 -   [amazon pay](https://pay.amazon.com/)
 -   [skrill](https://www.skrill.com/)
 -   [payoneer](https://www.payoneer.com/)
+-   [IMBA Wallet](https://imbawallet.com/)
 
 ----------
 
