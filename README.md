@@ -202,6 +202,7 @@ If you don’t have technical background you can start from these hosted version
 -   [paper by dropbox](https://paper.dropbox.com/)
 -   [dynalist](https://dynalist.io/)
 -   [simplenote](https://simplenote.com/)
+-   [remynd](https://remyndai.com/)
 
 ----------
 
