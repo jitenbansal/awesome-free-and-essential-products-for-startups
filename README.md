@@ -102,6 +102,7 @@ If you don’t have technical background you can start from these hosted version
 -   [Zulip](https://www.zulipchat.com/) (open source)
 
 ----------
+- [Feedvote](https://feedvote.app) - Free customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ### Lead Generation
 
