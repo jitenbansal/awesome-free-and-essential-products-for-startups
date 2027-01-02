@@ -185,6 +185,7 @@ If you don’t have technical background you can start from these hosted version
 
 
 -   [betapage](https://betapage.co/)
+-   [WhiteLabelSaaS](https://whitelabelsaas.io) (curated directory of 90+ white-label SaaS platforms with free verified vendor listings)
 -   [producthunt](https://www.producthunt.com/)
 -   [hacker news](https://news.ycombinator.com/show)
 -   [indiehackers](https://www.indiehackers.com/new-product)
