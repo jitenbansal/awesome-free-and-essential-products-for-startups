@@ -334,6 +334,7 @@ If you don’t have technical background you can start from these hosted version
 -   [ninjaoutreach](https://ninjaoutreach.com/)
 -   [buzzsumo](http://buzzsumo.com/)
 -   [buzzstream](http://www.buzzstream.com/)
+- [SponsorRadar Aircheck](https://www.sponsorradar.io/tools/aircheck) - Free no-signup podcast proof-of-read verifier and sponsorship CPM/ROI benchmark tool
 
 ----------
 
